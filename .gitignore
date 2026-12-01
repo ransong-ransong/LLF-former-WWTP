@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.idea/
+outputs/
+runs/
+results/
+predictions/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.log
+*.tmp
+

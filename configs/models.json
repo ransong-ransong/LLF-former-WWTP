@@ -1,0 +1,91 @@
+{
+  "PatchTST": {
+    "Lookback": 24,
+    "Config": {
+      "d_model": 64,
+      "n_heads": 2,
+      "e_layers": 2,
+      "patch_len": 6,
+      "dropout": 0.1,
+      "lr": 0.002,
+      "batch_size": 128,
+      "d_ff": 128,
+      "weight_decay": 0.0001
+    }
+  },
+  "CMamba": {
+    "Lookback": 72,
+    "Config": {
+      "d_model": 128,
+      "d_ff": 128,
+      "d_state": 16,
+      "e_layers": 3,
+      "patch_len": 16,
+      "dropout": 0.1,
+      "head_dropout": 0.1,
+      "lr": 0.002,
+      "batch_size": 128,
+      "weight_decay": 0.0
+    }
+  },
+  "TimeMixer": {
+    "Lookback": 48,
+    "Config": {
+      "d_model": 32,
+      "d_ff": 64,
+      "e_layers": 2,
+      "down_sampling_layers": 1,
+      "channel_independence": 1,
+      "moving_avg": 25,
+      "dropout": 0.3,
+      "lr": 0.001,
+      "batch_size": 128
+    }
+  },
+  "ModernTCN": {
+    "Lookback": 36,
+    "Config": {
+      "width": 32,
+      "kernel": 31,
+      "patch_size": 4,
+      "dropout": 0.1,
+      "lr": 0.0003,
+      "batch_size": 256,
+      "weight_decay": 0.001
+    }
+  },
+  "iTransformer": {
+    "Lookback": 36,
+    "Config": {
+      "d_model": 64,
+      "n_heads": 4,
+      "e_layers": 2,
+      "dropout": 0.2,
+      "lr": 0.0003,
+      "batch_size": 256,
+      "d_ff": 128
+    }
+  },
+  "LSTM": {
+    "Lookback": 36,
+    "Config": {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "lr": 0.001,
+      "batch_size": 128,
+      "weight_decay": 0.001
+    }
+  },
+  "GRU": {
+    "Lookback": 12,
+    "Config": {
+      "hidden_size": 128,
+      "num_layers": 1,
+      "dropout": 0.1,
+      "lr": 0.004,
+      "batch_size": 128,
+      "weight_decay": 0.0001
+    }
+  }
+}

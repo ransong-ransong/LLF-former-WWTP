@@ -1,0 +1,47 @@
+{
+  "Source": "https://raw.githubusercontent.com/DantEzio/Koopman_AAO_Dynamic/main/data.csv",
+  "DOI": "10.3390/w15101960",
+  "Inputs": [
+    "In_COD",
+    "In_NH3-N",
+    "In_Flow",
+    "Out_COD",
+    "Out_NH3-N",
+    "Out_TN",
+    "Out_TP"
+  ],
+  "Targets": [
+    "COD",
+    "TN",
+    "TP",
+    "NH3-N"
+  ],
+  "Mapping": {
+    "In_COD": "进水COD",
+    "In_NH3-N": "进水氨氮",
+    "In_Flow": "1号生物反应池瞬时流量",
+    "Out_COD": "出水COD",
+    "Out_NH3-N": "出水氨氮",
+    "Out_TN": "出水TN",
+    "Out_TP": "出水TP"
+  },
+  "Split_positions": {
+    "train": [
+      0,
+      3000
+    ],
+    "validation": [
+      3000,
+      3333
+    ],
+    "test": [
+      3333,
+      4167
+    ]
+  },
+  "Windows": {
+    "train": 2905,
+    "validation": 310,
+    "test": 811
+  }
+}

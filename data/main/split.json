@@ -1,0 +1,49 @@
+{
+  "total_hours": 26304,
+  "split_rule": "floor(0.72*N), floor(0.80*N) on full hourly axis",
+  "splits": {
+    "train": {
+      "start": "2022-01-01 00:00:00",
+      "end": "2024-02-29 01:00:00",
+      "hours": 18938,
+      "ratio_realized": 0.7199665450121655,
+      "start_pos": 0,
+      "end_pos_exclusive": 18938
+    },
+    "validation": {
+      "start": "2024-02-29 02:00:00",
+      "end": "2024-05-26 18:00:00",
+      "hours": 2105,
+      "ratio_realized": 0.08002585158150852,
+      "start_pos": 18938,
+      "end_pos_exclusive": 21043
+    },
+    "test": {
+      "start": "2024-05-26 19:00:00",
+      "end": "2024-12-31 23:00:00",
+      "hours": 5261,
+      "ratio_realized": 0.20000760340632603,
+      "start_pos": 21043,
+      "end_pos_exclusive": 26304
+    }
+  },
+  "inputs": [
+    "进水_COD",
+    "进水_氨氮",
+    "进水_流量",
+    "出水_COD",
+    "出水_氨氮",
+    "出水_总氮",
+    "出水_总磷",
+    "出水_pH平均",
+    "出水_pH最大",
+    "出水_pH最小",
+    "出水_流量"
+  ],
+  "targets": [
+    "出水_COD",
+    "出水_总氮",
+    "出水_总磷",
+    "出水_氨氮"
+  ]
+}
